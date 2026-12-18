@@ -1,0 +1,917 @@
+
+/* =========================================
+   BEHIND THE CANVAS
+   Main Stylesheet
+========================================= */
+
+/* 1. General Settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f0e6;
+    color: #493326;
+    font-family: Georgia, serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* 2. Header & Navigation */
+
+header {
+    background-color: #493326;
+    padding: 22px 5%;
+    border-bottom: 1px solid #a18156;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav h1.logo {
+    color: #f5f0e6;
+    font-size: 25px;
+    font-weight: normal;
+    margin: 0;
+}
+
+nav ul.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    display: inline-block;
+    color: #f5f0e6;
+    font-size: 14px;
+    padding: 10px 13px;
+    border-radius: 2px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #e8ddcc;
+    color: #493326;
+}
+
+/* 3. Home Page — Hero */
+
+#hero {
+    background-color: #eee5d8;
+    padding: 75px 8%;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    width: 55%;
+}
+
+#hero h2 {
+    color: #493326;
+    font-size: clamp(36px, 4vw, 52px);
+    font-weight: normal;
+    line-height: 1.25;
+    margin-bottom: 25px;
+}
+
+#hero p {
+    color: #705844;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+#hero a {
+    display: inline-block;
+    background-color: #76563e;
+    color: #fffdf9;
+    padding: 14px 28px;
+    border: 1px solid #76563e;
+    transition: 0.3s ease;
+}
+
+#hero a:hover {
+    background-color: #493326;
+    border-color: #493326;
+}
+
+#hero img {
+    width: 38%;
+    height: 430px;
+    object-fit: contain;
+}
+
+/* 4. Home Page — Featured Paintings */
+
+#featured {
+    background-color: #f5f0e6;
+    padding: 75px 7%;
+    text-align: center;
+}
+
+#featured .section-heading {
+    margin-bottom: 45px;
+}
+
+#featured .section-heading h2 {
+    color: #493326;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+#featured .section-heading p {
+    color: #8b755e;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.painting-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Painting Cards */
+
+.painting-card {
+    display: block;
+    width: 100%;
+    min-height: 0;
+    height: 100%;
+    margin: 0;
+    padding: 0 0 22px;
+    overflow: hidden;
+    background-color: #fffdf9;
+    border: 1px solid #e8dfd2;
+    color: #493326;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.painting-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(73, 55, 41, 0.12);
+}
+
+.painting-card img {
+    display: block;
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+
+.painting-card:hover img {
+    transform: scale(1.03);
+}
+
+.painting-card h3 {
+    color: #493326;
+    font-size: 21px;
+    font-weight: normal;
+    line-height: 1.4;
+    margin: 0 20px 9px;
+}
+
+.painting-card p {
+    color: #8b755e;
+    font-size: 14px;
+    margin: 0 20px;
+}
+
+/* 5. Home Page — Behind the Mystery */
+
+#mystery {
+    background-color: #e9dece;
+    padding: 75px 8%;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.mystery-content {
+    width: 55%;
+}
+
+#mystery h2 {
+    color: #a18156;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+#mystery h3 {
+    color: #493326;
+    font-size: 32px;
+    font-weight: normal;
+    line-height: 1.4;
+}
+
+#mystery p {
+    color: #705844;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+#mystery a {
+    display: inline-block;
+    background-color: #76563e;
+    color: #fffdf9;
+    padding: 13px 25px;
+    transition: 0.3s ease;
+}
+
+#mystery a:hover {
+    background-color: #493326;
+}
+
+#mystery img {
+    width: 38%;
+    height: 350px;
+    object-fit: contain;
+}
+
+/* 6. Paintings Page — Search & Filters */
+
+#paintings-page {
+    background-color: #f5f0e6;
+}
+
+.gallery-controls {
+    max-width: 1150px;
+    margin: 35px auto 45px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.search-input {
+    width: 350px;
+    max-width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #d4c2a9;
+    border-radius: 2px;
+    background-color: #fffdf9;
+    color: #493326;
+    font-family: Georgia, serif;
+    font-size: 14px;
+}
+
+.search-input:focus {
+    border-color: #a18156;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(161, 129, 86, 0.12);
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
+}
+
+.filter-btn {
+    padding: 10px 16px;
+    border: 1px solid #c9b69c;
+    border-radius: 2px;
+    background-color: #eee5d8;
+    color: #493326;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #76563e;
+    border-color: #76563e;
+    color: #fffdf9;
+}
+
+.painting-category {
+    display: block;
+    color: #a18156;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin: 0 20px 10px;
+}
+
+.no-results {
+    color: #8b755e;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    padding: 30px;
+}
+
+/* Paintings Page — Unified Grid */
+
+#paintings-page #featured {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 50px 7%;
+    text-align: left;
+}
+
+#paintings-page .section-heading,
+#paintings-page .gallery-controls,
+#paintings-page #noResultsMsg {
+    grid-column: 1 / -1;
+}
+
+/* Allows all painting cards to share one grid */
+#paintings-page .painting-container {
+    display: contents;
+}
+
+#paintings-page .painting-card,
+#paintings-page #featured > a.painting-card {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-height: 0;
+    height: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 0 18px;
+    background-color: #fffdf9;
+    border: 1px solid #e8dfd2;
+    text-align: left;
+    overflow: hidden;
+}
+
+#paintings-page .painting-card img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    margin: 0 0 18px;
+}
+
+#paintings-page .painting-card .painting-category {
+    margin: 0 18px 8px;
+}
+
+#paintings-page .painting-card h3 {
+    font-size: 19px;
+    margin: 0 18px 8px;
+}
+
+#paintings-page .painting-card p {
+    font-size: 14px;
+    margin: 0 18px;
+}
+
+/* 7. Trending Page */
+
+.trending-page {
+    background-color: #f8f5ef;
+    min-height: 100vh;
+    padding-bottom: 70px;
+}
+
+.trending-hero {
+    text-align: center;
+    padding: 85px 20px 75px;
+    background-color: #eee6d8;
+}
+
+.trending-subtitle {
+    color: #a17b4d;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.trending-hero h1 {
+    color: #493729;
+    font-size: 48px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.trending-hero > p:last-child {
+    color: #796b5c;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: auto;
+}
+
+.trending-gallery {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 30px;
+}
+
+.trending-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.trending-heading h2 {
+    color: #493729;
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.trending-heading p {
+    color: #8b7b6a;
+    font-size: 14px;
+}
+
+.trending-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.trending-card {
+    background-color: #fffdf9;
+    border: 1px solid #e8dfd2;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trending-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(73, 55, 41, 0.12);
+}
+
+.trending-image {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    background-color: #eee6d8;
+}
+
+.trending-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.trending-card:hover .trending-image img {
+    transform: scale(1.05);
+}
+
+.trending-card-info {
+    padding: 22px;
+}
+
+.trending-card-info h3 {
+    color: #493729;
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+.trending-card-info p {
+    color: #8b7b6a;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.trending-card-info a {
+    color: #a17b4d;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.trending-card-info a:hover {
+    color: #493729;
+}
+
+/* 8. About Us Page */
+
+.about-page {
+    background: #f5f0e6;
+    color: #493326;
+    padding: 75px 8%;
+}
+
+.about-hero {
+    position: relative;
+    text-align: center;
+    padding: 105px 12%;
+    background: #e9dece;
+    border: 1px solid #d4c2a9;
+    margin-bottom: 85px;
+}
+
+.about-hero::before {
+    content: "BEHIND THE CANVAS";
+    display: block;
+    color: #a18156;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.about-hero h1 {
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: normal;
+    margin-bottom: 28px;
+    line-height: 1.2;
+}
+
+.about-hero p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 19px;
+    line-height: 2;
+    color: #705844;
+}
+
+.about-section {
+    max-width: 1100px;
+    margin: 0 auto 85px;
+}
+
+.about-section h2 {
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.about-section > p {
+    font-size: 18px;
+    line-height: 2;
+    color: #705844;
+}
+
+.about-section h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 2px;
+    background: #ad8b5e;
+    margin-top: 18px;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.about-card {
+    position: relative;
+    background: #eee5d8;
+    border: 1px solid #d9c9b5;
+    border-radius: 2px;
+    padding: 42px 35px;
+    transition: all 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    background: #e8dccb;
+    border-color: #ad8b5e;
+}
+
+.about-card h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.about-card p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #705844;
+}
+
+.about-vision {
+    max-width: 1100px;
+    text-align: center;
+    background: #493326;
+    color: #f5f0e6;
+    padding: 65px 10%;
+    margin-top: 90px;
+}
+
+.about-vision h2 {
+    color: #f5f0e6;
+}
+
+.about-vision h2::after {
+    margin: 18px auto 0;
+    background: #c6a574;
+}
+
+.about-vision p {
+    color: #e5d7c5;
+    font-size: 18px;
+    line-height: 2;
+}
+
+/* 9. Painting Details Page */
+
+.painting-details-page {
+    background-color: #f5f0e6;
+    padding: 40px 8%;
+}
+
+.painting-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.painting-image-box {
+    width: 40%;
+}
+
+.painting-hero img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.painting-meta {
+    flex: 1;
+    min-width: 250px;
+}
+
+.painting-meta h1 {
+    color: #493326;
+    font-size: 32px;
+}
+
+.painting-meta p {
+    color: #76563e;
+    font-size: 17px;
+}
+
+.back-link {
+    display: inline-block;
+    background-color: #76563e;
+    color: white;
+    padding: 10px 18px;
+    margin-top: 15px;
+}
+
+.details-section {
+    background-color: #ede3d4;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+    line-height: 1.7;
+}
+
+.details-section h2 {
+    color: #493326;
+    margin-bottom: 15px;
+}
+
+.details-section h3 {
+    margin-bottom: 8px;
+}
+
+.details-section p {
+    color: #493326;
+    font-size: 16px;
+}
+
+.details-section ul {
+    padding-left: 25px;
+}
+
+.details-section li {
+    color: #493326;
+    margin-bottom: 12px;
+}
+
+/* 10. Footer */
+
+.footer {
+    background-color: #493326;
+    color: #f5efe5;
+    padding: 45px 30px 15px;
+    text-align: center;
+}
+
+.footer h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #e5d5c2;
+    font-size: 15px;
+}
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #f5efe5;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #c9a783;
+}
+
+.footer-bottom {
+    border-top: 1px solid #80634d;
+    padding-top: 15px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+/* 11. Responsive Design */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .painting-container,
+    .trending-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #paintings-page #featured {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    nav ul.nav-links {
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    #hero,
+    #mystery {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 7%;
+    }
+
+    .hero-content,
+    .mystery-content {
+        width: 100%;
+    }
+
+    #hero img,
+    #mystery img {
+        width: 100%;
+        height: 300px;
+    }
+
+    #featured {
+        padding: 50px 6%;
+    }
+
+    #featured .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .painting-container,
+    .trending-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    #paintings-page #featured {
+        grid-template-columns: 1fr;
+        padding: 35px 18px;
+    }
+
+    .painting-card img {
+        height: 280px;
+    }
+
+    #paintings-page .painting-card img {
+        height: 260px;
+    }
+
+    .gallery-controls {
+        flex-direction: column;
+        padding: 0 10px;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    .trending-hero {
+        padding: 60px 20px;
+    }
+
+    .trending-hero h1 {
+        font-size: 36px;
+    }
+
+    .trending-gallery {
+        padding: 45px 18px;
+    }
+
+    .trending-image {
+        height: 280px;
+    }
+
+    .painting-details-page {
+        padding: 25px 5%;
+    }
+
+    .painting-image-box {
+        width: 100%;
+    }
+
+    .painting-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .painting-hero img {
+        width: 100%;
+    }
+
+    .about-page {
+        padding: 40px 6%;
+    }
+
+    .about-hero {
+        padding: 65px 8%;
+        margin-bottom: 55px;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section h2 {
+        font-size: 29px;
+    }
+
+    .about-card {
+        padding: 30px 25px;
+    }
+}

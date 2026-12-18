@@ -1,0 +1,19 @@
+cat > .gitignore <<'EOF'
+# Database credentials
+includes/connection-db.php
+
+# Mac system files
+.DS_Store
+**/.DS_Store
+__MACOSX/
+
+# Editor files
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+EOF
+
+# Original database backup - contains real admin accounts
+behindthecanvas_final.sql

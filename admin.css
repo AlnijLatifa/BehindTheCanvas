@@ -1,0 +1,342 @@
+
+/* =========================================
+   BEHIND THE CANVAS — ADMIN STYLES
+========================================= */
+
+.admin-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #f5f0e6;
+    color: #493326;
+    border: 1px solid #e8dfd2;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(73, 51, 38, 0.10);
+}
+
+.admin-container h1 {
+    color: #493326;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: normal;
+    margin: 0 0 20px;
+}
+
+.admin-container p {
+    color: #76563e;
+    font-size: 16px;
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+
+/* Admin Links and Buttons */
+
+.admin-container a {
+    display: inline-block;
+    background: #76563e;
+    color: #fffdf9;
+    padding: 11px 18px;
+    border: 1px solid #76563e;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 5px 3px 5px 0;
+    font-family: Georgia, serif;
+    transition: 0.3s ease;
+}
+
+.admin-container a:hover {
+    background: #493326;
+    border-color: #493326;
+    color: #fffdf9;
+}
+
+/* Dashboard Table */
+
+.admin-container table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fffdf9;
+    margin-top: 30px;
+    border: 1px solid #e8dfd2;
+}
+
+.admin-container th {
+    background: #493326;
+    color: #fffdf9;
+    padding: 16px 12px;
+    text-align: center;
+    border: 1px solid #d9c9b5;
+    font-size: 16px;
+}
+
+.admin-container td {
+    padding: 15px 12px;
+    text-align: center;
+    color: #493326;
+    border: 1px solid #e8dfd2;
+}
+
+.admin-container tbody tr:nth-child(even),
+.admin-container tr:nth-child(even) {
+    background: #f1e8dc;
+}
+
+.admin-container tr:hover {
+    background: #e9dece;
+}
+
+/* Painting Thumbnails */
+
+.admin-container td img {
+    width: 90px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #e8dfd2;
+}
+
+/* Edit and Delete Buttons */
+
+.admin-container a[href^="update-painting.php"],
+.admin-container a[href^="update-museum.php"],
+.admin-container a[href^="update-artist.php"] {
+    background: #76563e;
+    border-color: #76563e;
+}
+
+.admin-container a[href^="delete-painting.php"],
+.admin-container a[href^="delete-museum.php"],
+.admin-container a[href^="delete-artist.php"] {
+    background: #984c44;
+    border-color: #984c44;
+}
+
+.admin-container a[href^="delete-painting.php"]:hover,
+.admin-container a[href^="delete-museum.php"]:hover,
+.admin-container a[href^="delete-artist.php"]:hover {
+    background: #78352f;
+    border-color: #78352f;
+}
+
+/* Admin Forms */
+
+.admin-container form {
+    max-width: 800px;
+    margin: 25px auto;
+}
+
+.admin-container label {
+    display: inline-block;
+    color: #493326;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.admin-container input[type="text"],
+.admin-container input[type="password"],
+.admin-container input[type="number"],
+.admin-container input[type="file"],
+.admin-container select,
+.admin-container textarea {
+    width: 100%;
+    padding: 13px 14px;
+    margin-top: 7px;
+    border: 1px solid #c8b49e;
+    border-radius: 6px;
+    background: #fffdf9;
+    color: #493326;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-container textarea {
+    min-height: 120px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.admin-container input:focus,
+.admin-container select:focus,
+.admin-container textarea:focus {
+    outline: none;
+    border-color: #a18156;
+    box-shadow: 0 0 0 3px rgba(161, 129, 86, 0.12);
+}
+
+/* Submit Buttons */
+
+.admin-container input[type="submit"],
+.admin-container button[type="submit"] {
+    background: #76563e;
+    color: #fffdf9;
+    padding: 13px 25px;
+    border: 1px solid #76563e;
+    border-radius: 6px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.admin-container input[type="submit"]:hover,
+.admin-container button[type="submit"]:hover {
+    background: #493326;
+    border-color: #493326;
+}
+
+/* Checkbox */
+
+.admin-container input[type="checkbox"] {
+    accent-color: #76563e;
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+}
+
+/* =========================================
+   ADMIN LOGIN
+========================================= */
+
+.login-container {
+    max-width: 440px;
+    margin: 60px auto;
+    padding: 45px 35px;
+    box-sizing: border-box;
+    border-radius: 14px;
+    text-align: left;
+}
+
+.login-container h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.login-container form {
+    width: 100%;
+    margin: 20px auto 0;
+}
+
+.login-container label {
+    font-size: 16px;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+    height: 46px;
+    margin-bottom: 2px;
+}
+
+.login-container input[type="submit"] {
+    width: 100%;
+    margin: 8px 0 15px;
+    font-size: 16px;
+}
+
+.login-container a {
+    display: block;
+    text-align: center;
+    background: transparent;
+    color: #76563e;
+    border: none;
+    margin-top: 12px;
+}
+
+.login-container a:hover {
+    background: transparent;
+    color: #493326;
+    text-decoration: underline;
+}
+
+.login-container p {
+    color: #984c44;
+    text-align: center;
+}
+
+/* =========================================
+   DELETE CONFIRMATION
+========================================= */
+
+.delete-container {
+    max-width: 600px;
+    text-align: center;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.delete-container img {
+    max-width: 180px;
+    max-height: 220px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.delete-container input[type="submit"],
+.delete-container button[type="submit"] {
+    background: #984c44;
+    border-color: #984c44;
+}
+
+.delete-container input[type="submit"]:hover,
+.delete-container button[type="submit"]:hover {
+    background: #78352f;
+    border-color: #78352f;
+}
+
+/* =========================================
+   RESPONSIVE ADMIN PAGES
+========================================= */
+
+@media (max-width: 768px) {
+    .admin-container {
+        width: 94%;
+        padding: 22px 16px;
+        margin: 25px auto;
+    }
+
+    .admin-container h1 {
+        font-size: 28px;
+    }
+
+    .admin-container table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .admin-container th,
+    .admin-container td {
+        padding: 12px 10px;
+    }
+
+    .admin-container td img {
+        width: 65px;
+        height: 75px;
+    }
+
+    .login-container {
+        max-width: 440px;
+        padding: 35px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        width: 92%;
+        padding: 30px 20px;
+    }
+
+    .login-container h1 {
+        font-size: 30px;
+    }
+
+    .admin-container a {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,47 @@
+
+/* Styles scoped to Artists and Locations pages only. */
+.artists-page, .artist-details-page, .locations-page { background:#f5f0e6; color:#493326; min-height:65vh; padding:52px 5%; }
+.artists-intro, .artist-details-intro, .locations-intro { max-width:900px; margin:0 auto 38px; text-align:center; }
+.artists-intro h2, .artist-details-intro h2, .locations-intro h2 { font-size:38px; font-weight:normal; margin:8px 0 14px; }
+.artists-intro p, .artist-details-intro p, .locations-intro p { color:#705844; line-height:1.8; }
+.artists-kicker { color:#a18156; letter-spacing:2px; font-size:12px; }
+.artists-grid, .locations-grid, .artist-paintings-grid { max-width:1180px; margin:auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.artist-card, .location-card, .artist-painting-card { display:block; background:#fffdf9; border:1px solid #e8dfd2; color:#493326; text-decoration:none; overflow:hidden; transition:.25s ease; }
+.artist-card:hover, .location-card:hover, .artist-painting-card:hover { transform:translateY(-5px); box-shadow:0 10px 25px rgba(73,55,41,.12); }
+.artist-card img { width:100%; height:280px; object-fit:cover; display:block; }
+.artist-card-body, .location-card-body { padding:20px; }
+.artist-card h3, .location-card h3 { margin:0 0 8px; font-size:21px; font-weight:normal; }
+.artist-card p, .location-card p { color:#8b755e; margin:0; line-height:1.6; }
+.artist-card .artist-link { display:inline-block; color:#a18156; margin-top:15px; font-size:13px; }
+.artist-profile { max-width:1000px; margin:0 auto 50px; display:grid; grid-template-columns:minmax(220px,360px) 1fr; gap:35px; align-items:start; background:#fffdf9; padding:25px; border:1px solid #e8dfd2; }
+.artist-profile img { width:100%; max-height:430px; object-fit:cover; }
+.artist-profile h1 { font-size:34px; font-weight:normal; margin:5px 0 14px; }
+.artist-profile p { line-height:1.85; color:#705844; }
+.artist-style { color:#a18156 !important; }
+.artist-section-title { text-align:center; font-size:28px; font-weight:normal; margin:40px 0 25px; }
+.artist-painting-card img { width:100%; height:220px; object-fit:cover; display:block; }
+.artist-painting-card div { padding:15px; }
+.artist-painting-card h3 { font-size:18px; font-weight:normal; margin:0 0 6px; }
+.artist-painting-card p { color:#8b755e; margin:0; }
+.artist-empty { max-width:850px; margin:25px auto; padding:25px; text-align:center; background:#fffdf9; color:#705844; border:1px solid #e8dfd2; line-height:1.7; }
+@media(max-width:800px){.artists-grid,.locations-grid,.artist-paintings-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.artist-profile{grid-template-columns:1fr;}}
+@media(max-width:520px){.artists-grid,.locations-grid,.artist-paintings-grid{grid-template-columns:1fr;}.artists-intro h2,.artist-details-intro h2,.locations-intro h2{font-size:30px;}.artists-page,.artist-details-page,.locations-page{padding:35px 18px;}}
+
+.artist-image-placeholder { min-height:280px; display:flex; align-items:center; justify-content:center; padding:20px; background:#e9dece; color:#8b755e; text-align:center; font-size:14px; }
+.artist-profile-placeholder { min-height:300px; height:100%; }
+
+.artist-profile .back-button {
+    display: inline-block;
+    background-color: #76563f;
+    color: #ffffff;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 20px;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+    .artist-profile .back-button:hover {
+        background-color: #5b402e;
+        color: #ffffff;
+    }
