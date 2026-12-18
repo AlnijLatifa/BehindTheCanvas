@@ -4,7 +4,13 @@
 
 The website also provides information about artists and museums, creating a richer way to explore the world of art.
 
+## Screenshots
+
+### Homepage
 ![Behind the Canvas Homepage](screenshots/homepage.png)
+
+### Paintings
+![Paintings Page](screenshots/paintings.png)
 
 ## Features
 
