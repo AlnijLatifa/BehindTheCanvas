@@ -4,6 +4,8 @@
 
 The website also provides information about artists and museums, creating a richer way to explore the world of art.
 
+![Behind the Canvas Homepage](screenshots/homepage.png)
+
 ## Features
 
 - **Explore Paintings:** Browse artworks and discover their stories, hidden meanings, mysteries, colors, and symbols.
