@@ -15,6 +15,9 @@ The website also provides information about artists and museums, creating a rich
 ### Artists
 ![Artists Page](screenshots/artists.png)
 
+### Museums & Locations
+![Museums and Locations Page](screenshots/locations.png)
+
 ## Features
 
 - **Explore Paintings:** Browse artworks and discover their stories, hidden meanings, mysteries, colors, and symbols.
